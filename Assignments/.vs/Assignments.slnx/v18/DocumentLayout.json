@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\IT step\\lkharItStepAssignments\\Assignments\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{01CF50B4-2841-431B-9C77-7DCE7F78D87F}|Assignment3\\Assignment3.csproj|c:\\users\\user\\desktop\\it step\\lkharitstepassignments\\assignments\\assignment3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01CF50B4-2841-431B-9C77-7DCE7F78D87F}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{74E57DD3-4539-4886-A5D8-723B54963FFF}|Assignment2\\Assignment2.csproj|c:\\users\\user\\desktop\\it step\\lkharitstepassignments\\assignments\\assignment2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{74E57DD3-4539-4886-A5D8-723B54963FFF}|Assignment2\\Assignment2.csproj|solutionrelative:assignment2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -20,11 +24,25 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\IT step\\lkharItStepAssignments\\Assignments\\Assignment3\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\IT step\\lkharItStepAssignments\\Assignments\\Assignment3\\Program.cs",
+              "RelativeToolTip": "Assignment3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:19:29.972Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\IT step\\lkharItStepAssignments\\Assignments\\Assignment2\\Program.cs",
               "RelativeDocumentMoniker": "Assignment2\\Program.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\IT step\\lkharItStepAssignments\\Assignments\\Assignment2\\Program.cs",
               "RelativeToolTip": "Assignment2\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAB4AAAAAAAAAA==",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwAgAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T19:08:36.952Z",
               "EditorCaption": "",

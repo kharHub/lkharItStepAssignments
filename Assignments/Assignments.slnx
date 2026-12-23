@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="Assignment1/Assignment1.csproj" />
   <Project Path="Assignment2/Assignment2.csproj" Id="74e57dd3-4539-4886-a5d8-723b54963fff" />
+  <Project Path="Assignment3/Assignment3.csproj" Id="01cf50b4-2841-431b-9c77-7dce7f78d87f" />
 </Solution>
